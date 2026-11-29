@@ -4,50 +4,50 @@
 
 # Send every other address the band owns to the main one.
 [[redirects]]
-  from = "https://www.coyoteoutlaws.com/*"
-  to = "https://coyoteoutlaws.co.uk/:splat"
+  from = "https://www.coyoteoutlaws.co.uk/*"
+  to = "https://coyoteoutlaws.com/:splat"
   status = 301
   force = true
 
 [[redirects]]
-  from = "https://coyoteoutlaws.com/*"
-  to = "https://coyoteoutlaws.co.uk/:splat"
+  from = "https://coyoteoutlaws.co.uk/*"
+  to = "https://coyoteoutlaws.com/:splat"
   status = 301
   force = true
 
 [[redirects]]
   from = "https://www.coyoteoutlaws.uk/*"
-  to = "https://coyoteoutlaws.co.uk/:splat"
+  to = "https://coyoteoutlaws.com/:splat"
   status = 301
   force = true
 
 [[redirects]]
   from = "https://coyoteoutlaws.uk/*"
-  to = "https://coyoteoutlaws.co.uk/:splat"
+  to = "https://coyoteoutlaws.com/:splat"
   status = 301
   force = true
 
 [[redirects]]
   from = "https://www.coyoteoutlaws.info/*"
-  to = "https://coyoteoutlaws.co.uk/:splat"
+  to = "https://coyoteoutlaws.com/:splat"
   status = 301
   force = true
 
 [[redirects]]
   from = "https://coyoteoutlaws.info/*"
-  to = "https://coyoteoutlaws.co.uk/:splat"
+  to = "https://coyoteoutlaws.com/:splat"
   status = 301
   force = true
 
 [[redirects]]
   from = "https://www.coyoteoutlaws.store/*"
-  to = "https://coyoteoutlaws.co.uk/:splat"
+  to = "https://coyoteoutlaws.com/:splat"
   status = 301
   force = true
 
 [[redirects]]
   from = "https://coyoteoutlaws.store/*"
-  to = "https://coyoteoutlaws.co.uk/:splat"
+  to = "https://coyoteoutlaws.com/:splat"
   status = 301
   force = true
 

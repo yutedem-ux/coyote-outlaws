@@ -1,5 +1,5 @@
 # Admin panel settings (Decap CMS).
-# Log in at https://coyoteoutlaws.co.uk/admin with GitHub.
+# Log in at https://coyoteoutlaws.com/admin with GitHub.
 
 backend:
   name: github
@@ -10,8 +10,8 @@ backend:
   commit_messages:
     update: "Update {{collection}} “{{slug}}”"
 
-site_url: https://coyoteoutlaws.co.uk
-display_url: https://coyoteoutlaws.co.uk
+site_url: https://coyoteoutlaws.com
+display_url: https://coyoteoutlaws.com
 logo_url: /favicon.png
 
 media_folder: images/uploads
