@@ -1,0 +1,31 @@
+{
+  "band_name": "Coyote Outlaws",
+  "tagline": "Be proud to howl",
+  "tagline_secondary": "If you don't find us, we will find you",
+  "about": "The Coyote Outlaws are a brand new rock band based in Hebden Bridge, and they hail from the Underground Studio.\n\nExpect a cacophony of madness: big anthems, genuine alternative proto-punk styling, and everything else in between.\n\nSimon (guitar/vocals) is a misfit of a songwriter with an extensive catalogue of songs. At the studio he crossed paths with Australian drummer Teal, \"the Top Cat\", one of the best drummers north of Tasmania. For good measure Teal brought along an amazing bass and guitar player: Charlotte, aka Lottie \"the Cool Cat\".\n\nTogether we bring some amazing chemistry. We are the COYOTE OUTLAWS.",
+  "members": [
+    {
+      "name": "Simon",
+      "role": "Guitar / Vocals"
+    },
+    {
+      "name": "Teal “the Top Cat”",
+      "role": "Drums"
+    },
+    {
+      "name": "Lottie “the Cool Cat”",
+      "role": "Bass / Guitar"
+    }
+  ],
+  "featured_media": "",
+  "contact_email": "hello@example.com",
+  "booking_email": "",
+  "socials": {
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "spotify": "",
+    "bandcamp": ""
+  }
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Coyote Outlaws</title>
+  <meta name="description" content="Coyote Outlaws: a new rock band from Hebden Bridge, born at the Underground Studio. Live dates, music and how to get in touch.">
+  <link rel="canonical" href="https://coyoteoutlaws.co.uk/">
+  <meta name="theme-color" content="#000000">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coyote Outlaws">
+  <meta property="og:title" content="Coyote Outlaws">
+  <meta property="og:description" content="Be proud to howl. A new rock band from Hebden Bridge.">
+  <meta property="og:url" content="https://coyoteoutlaws.co.uk/">
+  <meta property="og:image" content="https://coyoteoutlaws.co.uk/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+<header class="nav" id="nav">
+    <a href="#top" class="nav-brand"><img src="/favicon.png" alt="" width="28" height="28"><span data-band-name>Coyote Outlaws</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" id="navToggle"><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#gigs">Gigs</a>
+      <a href="#listen" data-section-link="listen">Listen</a>
+      <a href="#about">About</a>
+      <a href="#photos" data-section-link="photos">Photos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <img class="hero-coyote" src="/coyote.jpg" alt="" width="400" height="370">
+      <h1 class="hero-mark"><img src="/wordmark.jpg" alt="Coyote Outlaws" width="1100" height="628"></h1>
+      <p class="hero-tagline" data-tagline>Be proud to howl</p>
+      <a class="next-gig" id="nextGig" href="#gigs" hidden>
+        <span class="next-gig-label">Next gig</span>
+        <span class="next-gig-when" id="nextGigWhen"></span>
+        <span class="next-gig-where" id="nextGigWhere"></span>
+      </a>
+      <div class="hero-cta">
+        <a class="btn btn-neon" href="#gigs">See us live</a>
+        <a class="btn btn-ghost" href="#listen" data-section-link="listen">Listen</a>
+      </div>
+    </section>
+
+    <section class="section" id="gigs">
+      <h2 class="section-title">Live dates</h2>
+      <ul class="gig-list" id="gigList" aria-live="polite">
+        <li class="gig-empty">Loading dates…</li>
+      </ul>
+    </section>
+
+    <section class="section" id="listen" hidden>
+      <h2 class="section-title">Listen</h2>
+      <div class="embed" id="embed"></div>
+    </section>
+
+    <section class="section" id="about">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div class="about-text" id="aboutText"></div>
+        <ul class="members" id="members"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="photos" hidden>
+      <h2 class="section-title">Photos</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="contact-line">General: <a id="contactEmail" href="#"></a></p>
+      <p class="contact-line" id="bookingWrap" hidden>Bookings: <a id="bookingEmail" href="#"></a></p>
+      <ul class="socials" id="socials"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-tag" data-tagline-secondary>If you don't find us, we will find you</p>
+    <p class="footer-small">&copy; <span id="year"></span> <span data-band-name>Coyote Outlaws</span></p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close" id="lightboxClose">&times;</button>
+    <img alt="" id="lightboxImg">
+  </div>
+</body>
+</html>

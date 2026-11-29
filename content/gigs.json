@@ -1,0 +1,13 @@
+{
+  "gigs": [
+    {
+      "date": "2026-11-26T19:15",
+      "venue": "The Grayston Unity",
+      "city": "Halifax",
+      "ticket_url": "https://thegraystonunity.co.uk/event/coyote-outlaws-free-entry/",
+      "button_text": "Free entry",
+      "sold_out": false,
+      "note": "Free entry – pick up a free ticket at the bar"
+    }
+  ]
+}

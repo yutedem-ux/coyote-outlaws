@@ -1,0 +1,69 @@
+# No build step: Netlify publishes the files as they are.
+[build]
+  publish = "."
+
+# Send every other address the band owns to the main one.
+[[redirects]]
+  from = "https://www.coyoteoutlaws.com/*"
+  to = "https://coyoteoutlaws.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://coyoteoutlaws.com/*"
+  to = "https://coyoteoutlaws.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.coyoteoutlaws.uk/*"
+  to = "https://coyoteoutlaws.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://coyoteoutlaws.uk/*"
+  to = "https://coyoteoutlaws.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.coyoteoutlaws.info/*"
+  to = "https://coyoteoutlaws.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://coyoteoutlaws.info/*"
+  to = "https://coyoteoutlaws.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.coyoteoutlaws.store/*"
+  to = "https://coyoteoutlaws.co.uk/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://coyoteoutlaws.store/*"
+  to = "https://coyoteoutlaws.co.uk/:splat"
+  status = 301
+  force = true
+
+# Edits made in the admin panel show up straight away.
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

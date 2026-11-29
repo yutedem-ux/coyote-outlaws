@@ -1,0 +1,88 @@
+# Admin panel settings (Decap CMS).
+# Log in at https://coyoteoutlaws.co.uk/admin with GitHub.
+
+backend:
+  name: github
+  repo: yutedem-ux/coyote-outlaws
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+  commit_messages:
+    update: "Update {{collection}} “{{slug}}”"
+
+site_url: https://coyoteoutlaws.co.uk
+display_url: https://coyoteoutlaws.co.uk
+logo_url: /favicon.png
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: pages
+    label: Website
+    editor:
+      preview: false
+    files:
+      - name: gigs
+        label: Gigs
+        file: content/gigs.json
+        fields:
+          - label: Gigs
+            name: gigs
+            widget: list
+            label_singular: gig
+            summary: "{{fields.date}} · {{fields.venue}}"
+            hint: Past gigs disappear from the site by themselves, so there's no need to delete them.
+            fields:
+              - { label: Date and start time, name: date, widget: datetime, format: "YYYY-MM-DDTHH:mm", date_format: "DD/MM/YYYY", time_format: "HH:mm" }
+              - { label: Venue, name: venue, widget: string }
+              - { label: Town or city, name: city, widget: string, required: false }
+              - { label: Ticket link, name: ticket_url, widget: string, required: false, hint: "Leave blank if it's pay on the door." }
+              - { label: Button text, name: button_text, widget: string, required: false, default: Tickets, hint: "e.g. Tickets, Free entry" }
+              - { label: Sold out, name: sold_out, widget: boolean, default: false, required: false }
+              - { label: Extra info, name: note, widget: string, required: false, hint: "e.g. Support from …, 18+ only" }
+
+      - name: site
+        label: Band info
+        file: content/site.json
+        fields:
+          - { label: Band name, name: band_name, widget: string }
+          - { label: Tagline (top of the page), name: tagline, widget: string }
+          - { label: Second tagline (footer), name: tagline_secondary, widget: string, required: false }
+          - { label: About the band, name: about, widget: text, hint: "Leave an empty line between paragraphs." }
+          - label: Members
+            name: members
+            widget: list
+            label_singular: member
+            summary: "{{fields.name}} · {{fields.role}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Role, name: role, widget: string, required: false }
+          - { label: Featured music or video link, name: featured_media, widget: string, required: false, hint: "Paste a Spotify, YouTube, SoundCloud or Bandcamp embed link. The Listen section shows up once this is filled in." }
+          - { label: Contact email, name: contact_email, widget: string }
+          - { label: Bookings email, name: booking_email, widget: string, required: false }
+          - label: Social links
+            name: socials
+            widget: object
+            hint: Paste full links. Blank ones are hidden.
+            fields:
+              - { label: Instagram, name: instagram, widget: string, required: false }
+              - { label: Facebook, name: facebook, widget: string, required: false }
+              - { label: TikTok, name: tiktok, widget: string, required: false }
+              - { label: YouTube, name: youtube, widget: string, required: false }
+              - { label: Spotify, name: spotify, widget: string, required: false }
+              - { label: Bandcamp, name: bandcamp, widget: string, required: false }
+
+      - name: gallery
+        label: Photos
+        file: content/gallery.json
+        fields:
+          - label: Photos
+            name: photos
+            widget: list
+            label_singular: photo
+            summary: "{{fields.caption}}"
+            hint: The Photos section shows up once there's at least one photo.
+            fields:
+              - { label: Photo, name: image, widget: image }
+              - { label: Caption, name: caption, widget: string, required: false }
